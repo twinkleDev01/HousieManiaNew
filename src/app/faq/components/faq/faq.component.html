@@ -1,0 +1,28 @@
+<div class="faq container-fluid">
+<div class="container p-5">
+    <h1>FAQ</h1>
+
+    <div class="faq-expansion">
+        <mat-accordion>
+            <ng-container *ngFor="let data of faq; let i=index">
+                <mat-expansion-panel class="my-2" [expanded]="i === 0 && panelOpenState" (opened)="panelOpenState = true"
+                (closed)="panelOpenState = false">
+    <mat-expansion-panel-header>
+    <mat-panel-title>
+    {{data.heading}}
+    </mat-panel-title>
+    
+    </mat-expansion-panel-header>
+    <p class="description">{{data.description}}</p>
+    </mat-expansion-panel>
+            </ng-container>
+            
+              
+              </mat-accordion>
+    </div>
+    
+</div>
+
+    
+</div>
+

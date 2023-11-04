@@ -1,0 +1,19 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+@font-face {
+    font-family: 'ATViCE';
+    src: url('./assets/fonts/ATViCE.ttf');
+  }
+
+  @font-face {
+    font-family: 'bananas';
+    src: url('./assets/fonts/BananasItalicPersonalUseRegular-WyBxO.ttf');
+  }
+
+  @font-face {
+    font-family: 'bananas';
+    src: url('./assets/fonts/Dax\ Regular.ttf');
+  }

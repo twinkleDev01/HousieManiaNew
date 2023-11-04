@@ -1,0 +1,52 @@
+.example-form {
+    // min-width: 150px;
+    // max-width: 500px;
+    // width: 100%;
+  }
+  
+  .example-full-width {
+    width: 100%;
+  }
+  
+  td {
+    padding-right: 8px;
+  }
+
+  .contact-us{
+    background-color: #1F1749;
+  }
+
+  .contact-us h1{
+    color: #fff;
+    font-size: 80px;
+    line-height: 100px;
+    font-weight: 400;
+    text-align: center;
+    font-family: 'ATViCE';
+  }
+  .yellow-text{
+    color: #FFCE3E;
+  }
+
+  .label{
+    color: rgb(170, 168, 168);
+    font-family: 'ATViCE';
+  }
+
+  .submit-btn{
+    background: linear-gradient(#FFCE3E, #CF7A0F);
+    padding: 28px 95px;
+    font-family: "ATViCE";
+    color: #5E3D13 !important;
+    font-size: 30px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+
+  ::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+    background-color: #171136 !important;
+  }
+
+  ::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) .mdc-text-field__input {
+    color: whitesmoke !important;
+  }
