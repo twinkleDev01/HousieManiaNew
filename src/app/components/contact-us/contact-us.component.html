@@ -1,0 +1,81 @@
+<div class="container-fluid contact-us">
+  <h1 class="pt-5">GET IN TOUCH <span class="yellow-text"> WITH US</span></h1>
+
+  <div class="container">
+    <form class="example-form form-contact" [formGroup]="contactUs" (ngSubmit)="SubmitDetail()">
+      <div class="example-full-width row" cellspacing="0">
+
+        <div class="col-sm-6">
+          <mat-form-field class="example-full-width">
+            <mat-label class="label">FIRST NAME</mat-label>
+            <input matInput formControlName="firstName">
+            <mat-error *ngIf="submitted && contactUs.get('firstName')?.hasError('required')">
+              First name is required
+            </mat-error>
+          </mat-form-field>
+        </div>
+        <div class="col-sm-6">
+          <mat-form-field class="example-full-width">
+            <mat-label class="label">LAST NAME</mat-label>
+            <input matInput formControlName="lastName">
+            <mat-error *ngIf="submitted && contactUs.get('lastName')?.hasError('required')">
+              Last name is required
+            </mat-error>
+          </mat-form-field>
+        </div>
+
+      </div>
+
+      <div class="example-full-width row" cellspacing="0">
+
+        <div class="col-sm-6">
+          <mat-form-field class="example-full-width">
+            <mat-label class="label">PHONE NUMBER</mat-label>
+            <input type="tel" matInput formControlName="phoneNumber">
+            <mat-error *ngIf="submitted && contactUs.get('phoneNumber')?.hasError('required')">
+              Phone number is required
+            </mat-error>
+            <mat-error *ngIf="submitted && contactUs.get('phoneNumber')?.hasError('pattern')">
+              Please enter a valid 10-digit phone number
+            </mat-error>
+          </mat-form-field>
+        </div>
+        <div class="col-sm-6">
+          <mat-form-field class="example-full-width">
+            <mat-label class="label">EMAIL</mat-label>
+            <input type="email" matInput formControlName="email">
+            <mat-error *ngIf="submitted && contactUs.get('email')?.hasError('required')">
+              Email is required
+            </mat-error>
+            <mat-error *ngIf="submitted && contactUs.get('email')?.hasError('email')">
+              Please enter a valid email address
+            </mat-error>
+          </mat-form-field>
+        </div>
+
+      </div>
+
+      <div class="example-full-width row" cellspacing="0">
+        <mat-form-field class="example-full-width">
+          <mat-label class="label">MESSAGE...</mat-label>
+          <textarea matInput formControlName="message" rows="5"></textarea>
+        </mat-form-field>
+
+      </div>
+
+
+      <div class="example-full-width row" cellspacing="0">
+        <div class="d-flex justify-content-center">
+          <button type="submit" class="submit-btn" mat-button>SUBMIT</button>
+        </div>
+
+      </div>
+
+      <!-- <button type="submit" [disabled]="!contactUs.valid">Submit</button> -->
+    </form>
+
+
+
+  </div>
+
+</div>

@@ -1,0 +1,80 @@
+<nav class="navbar backdrop">
+    <div class="navbar-container container">
+        <input type="checkbox" name="" id="" />
+        <div class="hamburger-lines">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+        </div>
+        <ul class="menu-items">
+          <div class="desktop-nav">
+            <ul class="nav-list" aria-label="Primary">
+             <li><a href="#home" (click)="check() " [ngClass]="{'active': fragment == 'home'}">HOME</a></li> 
+              <li><a href="#about" (click)="check() " [ngClass]="{'active': fragment == 'about'}">ABOUT</a></li>
+              <li>
+                <a href="#contact" (click)="check() " [ngClass]="{'active': fragment == 'contact'}">CONTACT US</a>
+              </li>
+              <li><a href="#faq" (click)="check() " [ngClass]="{'active': fragment == 'faq'}">FAQ</a></li>
+            </ul>
+  
+          </div>
+  
+            <ul class="mobile_optional">
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+                <li>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact Us</a>
+                </li>
+                <li>
+                    <a href="#faq">FAQ</a>
+                </li>
+                
+            </ul>
+        </ul>
+        <div class="home-wrap">
+          <span class="brand-logo">
+              <img src="https://images.prismic.io/housie-mania/9d74722c-13d9-4990-b6eb-608dfcce7a56_logo.png?auto=compress,format" alt="">
+          </span>
+          <p class="logo-text mt-1">Housie Mania</p>
+        </div>
+    </div>
+  </nav>
+  <div class="pt-5">
+  
+   
+      <div id="home" class="home">
+        <app-home></app-home>
+          </div>
+          <div id="about" class="about">
+        <app-about></app-about>
+          </div>
+          <div id="contact" class="contact">
+        <app-contact-us></app-contact-us>
+          </div>
+          <div id="faq" class="faq">
+        <app-faq></app-faq>
+          </div>
+   
+    
+  </div>
+  
+   
+  <div class="footer mt-5">
+    <div class="footer-div">
+      <h1>POWERED BY</h1>
+      <img
+        class="img-fluid"
+        src="https://images.prismic.io/housie-mania/3b3a4c6c-9285-45fa-9988-30aece815c35_resilencesoftlogo.png?auto=compress,format"
+        alt=""
+      />
+      <p> <a href="https://www.resiliencesoft.com/" target="_blank">www.resiliencesoft.com</a></p>
+    </div>
+    <div class="Copyright">
+      <p>Copyright © {{ year }} Housie Mania. All Rights Reserved</p>
+    </div>
+  </div>
+  

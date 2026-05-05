@@ -1,0 +1,66 @@
+
+.page_sec{
+    padding: 0px 0px 70px;
+}
+
+.heading{
+    font-family: 'Oswald', sans-serif;
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    background: #b10f0c;
+    padding: 30px 0;
+    margin: 0 0 30px;
+}
+
+
+
+.content_wrapper{
+    padding-top: 50px;
+    width: 80%;
+    margin: auto;
+}
+
+.content_wrapper p{
+    font-size: 14px;
+    line-height: 22px;
+    color: #fff;
+}
+
+.content_wrapper li{
+    font-size: 14px;
+    line-height: 22px;
+    color: #000;
+}
+
+.content_wrapper h3{
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    background: linear-gradient(180deg, #f6ba05 0%, #CF7A0F 100%);
+    padding: 10px 20px 10px 15px;
+    border-radius: 5px;
+    width: max-content;
+    margin: 30px 0 15px;
+}
+
+@media screen and (max-width: 567px) {
+    .heading{
+        font-family: "Oswald", sans-serif;
+        font-size: 28px;
+        text-align: center;
+        color: white;
+        background: #b10f0c;
+        padding: 26px 0;
+        margin: 0 0 30px;
+    }
+    .content_wrapper h3 {
+        font-size: 18px;
+        font-weight: 500;
+    }
+}
+@media screen and (max-width: 900px) {
+    .heading{
+        font-size: 40px;
+    }
+}

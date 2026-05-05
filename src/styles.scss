@@ -1,6 +1,6 @@
 /* You can add global styles to this file, and also import other style files */
 
-html, body { height: 100%; }
+html, body { height: 100%;     background-color: #1F1749;}
 body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
 
 @font-face {
@@ -16,4 +16,17 @@ body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
   @font-face {
     font-family: 'dax';
     src: url('./assets/fonts/Dax\ Regular.ttf');
+  }
+
+  body {
+    scrollbar-width: thin;
+  }
+  
+  body::-webkit-scrollbar {
+    width: 6px; 
+  }
+  
+  body::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ffdb71, #cf7a0f);
+    border-radius: 6px; 
   }
